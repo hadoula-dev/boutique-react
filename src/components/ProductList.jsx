@@ -1,6 +1,6 @@
 import ProductCard from "./ProductCard";
 
-const ProductList = ({ produits, onAjouter }) => {
+const ProductList = ({ produits, favoris, onAjouter, onBasculerFavori }) => {
 if (produits.length === 0) {
     return <p className="vide">Aucun produit</p>;
 }
@@ -15,6 +15,8 @@ return (
         image={produit.thumbnail}
         remise={produit.discountPercentage}
         stock={produit.stock}
+        estFavori={favoris.includes(produit.id)}
+        onBasculerFavori={() => onBasculerFavori(produit.id)}
         onAjouter={() => onAjouter(produit)}
         />
     ))}

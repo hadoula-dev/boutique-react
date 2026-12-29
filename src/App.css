@@ -196,3 +196,20 @@ color: #1f3a5f;
 color: #52606d;
 font-style: italic;
 }
+.coeur {
+position: absolute;
+top: 8px;
+right: 8px;
+width: 32px;
+height: 32px;
+border: none;
+background: transparent;
+font-size: 20px;
+line-height: 1;
+color: #b3bcc7;
+cursor: pointer;
+}
+
+.coeur--actif {
+color: #e05260;
+}
