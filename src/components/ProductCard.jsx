@@ -1,6 +1,6 @@
 import { formatPrix } from "../utils/format";
 
-const ProductCard = ({ titre, prix, image, remise, stock }) => {
+const ProductCard = ({ titre, prix, image, remise, stock, onAjouter }) => {
   return (
     <article className="carte">
       <img className="carte__image" src={image} alt={titre} />
@@ -12,7 +12,10 @@ const ProductCard = ({ titre, prix, image, remise, stock }) => {
 
       <h3 className="carte__titre">{titre}</h3>
       <p className="carte__prix">{formatPrix(prix)}</p>
-      <button className="carte__bouton">Ajouter au panier</button>
+
+      <button className="carte__bouton" onClick={onAjouter}>
+        Ajouter au panier
+      </button>
     </article>
   );
 };
