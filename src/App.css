@@ -120,3 +120,31 @@ margin: 0 0 16px;
 font-size: 20px;
 color: #1f3a5f;
 }
+.carte__badges {
+display: flex;
+gap: 6px;
+min-height: 20px;
+}
+
+.badge {
+padding: 3px 8px;
+font-size: 11px;
+font-weight: 700;
+border-radius: 20px;
+text-transform: uppercase;
+}
+
+.badge--promo {
+background: #fde2e2;
+color: #b42318;
+}
+
+.badge--stock {
+background: #fef0c7;
+color: #b54708;
+}
+
+.vide {
+color: #52606d;
+font-style: italic;
+}

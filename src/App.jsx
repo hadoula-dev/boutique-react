@@ -11,6 +11,9 @@ return (
     <Header />
     <main>
         <Section titre="Nos produits">
+
+{/* تجربة القائمة الفارغة <ProductList produits={[]} /> */}
+
         <ProductList produits={produits} />
         </Section>
     </main>
