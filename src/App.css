@@ -111,3 +111,12 @@ font-size: 14px;
 .footer p {
 margin: 0;
 }
+.section {
+margin-top: 32px;
+}
+
+.section h2 {
+margin: 0 0 16px;
+font-size: 20px;
+color: #1f3a5f;
+}
